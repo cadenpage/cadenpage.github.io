@@ -37,7 +37,7 @@ npm run build
 
 ## Graduate and Undergraduate Work
 
-The homepage has one Projects navigation link, with separate graduate and undergraduate groups divided by a rule. Graduate work currently links to Building a Way Up and includes a future course-project entry. Publication entries can be added when ready.
+The homepage has one Projects navigation link, with separate graduate and undergraduate groups divided by a rule. Graduate work currently links to Building a Way Up and Continual learning for WAMs. Publication entries can be added when ready.
 
 Undergraduate write-ups in `src/pages/projects/` cover Rotom, SLICE, probabilistic vision modeling, TeleOp-BC, and Ball-E. Original project images live in `public/images/projects/`. SLICE and probabilistic vision use figures from the supplied final presentations and omit public repository links while those repositories are being prepared. The other project pages link to their public code. Team credit and experimental limitations belong in each write-up.
 

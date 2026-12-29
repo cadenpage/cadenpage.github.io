@@ -15,7 +15,7 @@ This team project compared a FastDepth CNN baseline and a Dense Prediction Trans
 Team: Caden Page, Harsh Gaglani, Sohan Gupta, and Sanat Nair.
 
 <figure class="project-figure">
-  <img src="/images/projects/depth-comparison.png" alt="DPT and FastDepth comparison showing depth predictions, uncertainty maps, and absolute error" width="1314" height="886" loading="lazy" />
+  <img src="/images/projects/depth-comparison.webp" alt="DPT and FastDepth comparison showing depth predictions, uncertainty maps, and absolute error" width="1314" height="886" loading="lazy" />
   <figcaption>DPT (top) and FastDepth (bottom): predicted depth, uncertainty, and absolute error for the same scene. Figure supplied from the team presentation.</figcaption>
 </figure>
 

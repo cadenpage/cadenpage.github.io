@@ -44,7 +44,7 @@ export const undergraduateProjects = [
     "title": "Probabilistic Vision Modeling",
     "href": "/projects/depth-estimation/",
     "summary": "Course project comparing FastDepth and DPT for monocular depth and per-pixel uncertainty. DPT achieved 0.513 median-scaled RMSE.",
-    "image": "/images/projects/depth-comparison.png",
+    "image": "/images/projects/depth-comparison.webp",
     "imageAlt": "DPT and FastDepth depth, uncertainty, and error comparison",
     "imageWidth": 1314,
     "imageHeight": 886
